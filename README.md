@@ -31,7 +31,7 @@ Prattek/
 
 ```sh
 git clone <your-repo-url>
-cd Prattek
+cd ...
 ```
 
 ### 2. Install Frontend Dependencies
